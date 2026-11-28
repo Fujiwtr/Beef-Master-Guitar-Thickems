@@ -30,4 +30,4 @@ jobs:
           path: |
             build/BeefMaster_artefacts/Release/VST3
             build/BeefMaster_artefacts/Release/AU
-            build/BeefMaster_artefacts/Release/Standalone
+            build/BeefMaster_artefacts/Release/Standalone 
