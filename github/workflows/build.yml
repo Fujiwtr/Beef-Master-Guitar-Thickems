@@ -31,3 +31,7 @@ jobs:
             build/BeefMaster_artefacts/Release/VST3
             build/BeefMaster_artefacts/Release/AU
             build/BeefMaster_artefacts/Release/Standalone
+          path: |
+            build/BeefMaster_artefacts/Release/VST3
+            build/BeefMaster_artefacts/Release/AU
+            build/BeefMaster_artefacts/Release/Standalone
